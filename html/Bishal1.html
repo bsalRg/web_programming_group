@@ -1,24 +1,21 @@
 <!DOCTYPE html>
 <html>
-    <head>
+<head>
 <title>Bishal Regmi Resume</title>
+
 <style>
-    *{
+*{
     margin:0;
     padding:0;
     box-sizing:border-box;
-    font-family:Arial,Helvetica,sans-serif;
+    font-family:Arial, Helvetica, sans-serif;
 }
 
 body{
     background:linear-gradient(-45deg,#ff6b6b,#6c63ff,#00c9a7,#ffb347);
     background-size:400% 400%;
-
     padding:40px;
 }
-
-
-
 
 .resume{
     width:900px;
@@ -27,58 +24,15 @@ body{
     border-radius:20px;
     overflow:hidden;
     box-shadow:0 20px 40px rgba(0,0,0,.3);
-    
 }
 
-
-
+/* HEADER */
 header{
     text-align:center;
     padding:40px;
     color:white;
     background:linear-gradient(135deg,#6c63ff,#00c9a7);
-    position:relative;
-    overflow:hidden;
 }
-
-
-
-body{
-    background:linear-gradient(-45deg,#ff6b6b,#6c63ff,#00c9a7,#ffb347);
-    background-size:400% 400%;
-
-    padding:40px;
-}
-
-
-
-
-.resume{
-    width:900px;
-    margin:auto;
-    background:white;
-    border-radius:20px;
-    overflow:hidden;
-    box-shadow:0 20px 40px rgba(0,0,0,.3);
-    
-}
-
-
-
-header{
-    text-align:center;
-    padding:40px;
-    color:white;
-    background:linear-gradient(135deg,#6c63ff,#00c9a7);
-    position:relative;
-    overflow:hidden;
-}
-
-
-
-
-
-
 
 header img{
     width:170px;
@@ -86,11 +40,7 @@ header img{
     border-radius:50%;
     border:6px solid white;
     object-fit:cover;
-   
 }
-
-
-
 
 h1{
     margin-top:15px;
@@ -98,26 +48,14 @@ h1{
 }
 
 h3{
-   color:#fff;
+    color:#fff;
     background:rgba(255,255,255,0.15);
-
     padding:15px;
     border-radius:12px;
-
     font-size:18px;
-    line-height:1.8;
-
-    backdrop-filter:blur(10px);
-    border:1px solid rgba(255,255,255,0.3);  
 }
 
-
-header p{
-    width:80%;
-    margin:auto;
-    line-height:28px;
-}
-
+/* SECTION */
 section{
     padding:30px 40px;
 }
@@ -129,119 +67,195 @@ section h2{
     padding-left:10px;
 }
 
+/* CARD */
 .card p{
-   color:white;
+    color:white;
     background:linear-gradient(135deg,#3bc6c6,#00c9a7);
-    
-    padding:18px 20px;
+    padding:18px;
     border-radius:15px;
-    font-size:18px;
-    line-height:1.8;
-
-    box-shadow:0 10px 25px rgba(0,0,0,0.3); 
+    font-size:16px;
 }
 
+/* EDUCATION TABLE */
+table{
+    width:100%;
+    border-collapse:collapse;
+    margin-top:10px;
+}
 
+table, th, td{
+    border:1px solid #ddd;
+}
 
-.skills{
+th{
+    background:#6c63ff;
+    color:white;
+    padding:12px;
+}
+
+td{
+    padding:12px;
+}
+
+/* SKILLS LIST */
+.skills-list{
+    list-style:none;
     display:flex;
     flex-wrap:wrap;
-    gap:15px;
+    gap:10px;
+    padding:0;
 }
-.skills span{
-     color:#fff;
+
+.skills-list li{
     background:#2c3e50;
-
-    padding:18px 20px;
-    border-radius:10px;
-    font-size:18px;
-    line-height:1.8;
-
-    border-left:6px solid #ff6b6b;
+    color:#fff;
+    padding:10px 15px;
+    border-radius:8px;
 }
 
-
+/* PROJECT */
 .project p{
     color:white;
     background:linear-gradient(135deg,#dccc40,#889487);
-    
-    padding:18px 20px;
+    padding:18px;
     border-radius:15px;
-    font-size:18px;
-    line-height:1.8;
-
-    box-shadow:0 10px 25px rgba(0,0,0,0.3); 
 }
 
-
-
+/* FOOTER */
 footer{
     text-align:center;
     padding:20px;
-    background:hwb(242 51% 36%);
+    background:#6c63ff;
     color:white;
 }
-
 </style>
-    </head>
-    <body>
-        <div class="resume">
-          <header>
-          <img src="https://scontent-itm1-1.xx.fbcdn.net/v/t39.30808-6/605640378_1932440734336366_2906575703474538299_n.jpg?stp=dst-jpg_tt6&cstp=mx960x960&ctp=s960x960&_nc_cat=106&ccb=1-7&_nc_sid=6ee11a&_nc_ohc=8mPfsCoe7MMQ7kNvwHTCyfF&_nc_oc=AdqN3kJH56GRyhSJqkqMLf159SXYC8_frWiDCUiZlJYH9mECsntCzfM6Nm_sLyOgCbQ&_nc_zt=23&_nc_ht=scontent-itm1-1.xx&_nc_gid=GBSpASNh2C0G2BsLel8KeQ&_nc_ss=7c2a8&oh=00_Af90oKuKk0vEzfzuzs5MG3_CCW86-sSArnLHjGra3ONaLw&oe=6A43F089" alt="Profile" width="200">
-            <h1>Bishal Regmi</h1>
-            <h3>Computer Science and Information Technology Student</h3>
-            
-          </header>
-          <section>
-            <h2>About Me:</h2>
-            <div class="card">
-                <p>I am Bishal Regmi from Nepal. I have completed my B.Sc. in Computer Science and Information Technology (CSIT) and have worked as a Mobile Developer. I am passionate about mobile application development and enjoy learning new technologies. I am committed to building high-quality, user-friendly applications.
 
-Currently, I am pursuing my Master’s degree at KCGI, further strengthening my skills in advanced computing and software development.</p>
+</head>
 
-            </div>
-          </section>
-          <section>
-            <h2>Skills</h2>
-            <div class="skills">
-                <span>HTML</span>
-<span>CSS</span>
-<span>Java</span>
-<span>Python</span>
-<span>Flutter</span>
-<span>Node.js</span>
-            </div>
-          </section>
-          <section>
-            <h2>Projects</h2>
-            <div class="project">
-                <p>Hamro Palika App and Math Game</p>
-            </div>
-          </section>
-           <section>
-            <h2>Contact</h2>
-            <div class="contact">
-              <p>
-        📧 Email:
-        <a href="mailto:bishalregmi13@gmail.com">bishalregmi13@gmail.com</a>
-    </p>
+<body>
 
-    <p>
-        📞 Phone:
-        <a href="07047455928">07047455928</a>
-    </p>
+<div class="resume">
+
+<header>
+   <img src="../image/Bishal.jpg" alt="Bishal">
+    <h1>Bishal Regmi</h1>
+    <h3>Computer Science & Information Technology Student | Mobile Developer</h3>
+</header>
+
+<!-- ABOUT -->
+<section>
+<h2>About Me</h2>
+<div class="card">
 <p>
-   📍 Location:
-    <a href="https://www.google.com/maps?q=Pokhara,Nepal" target="_blank">
-        Pokhara, Nepal
-    </a>
-    </p>
-            </div>
-          </section>
-          <footer>
-            <p>&copy;2026 Bishal Regmi. All Rights Reserved.</p>
-          </footer>
-            
-        </div>
-    </body>
+I am Bishal Regmi from Nepal. I completed my Bachelor’s degree in Computer Science and Information Technology (CSIT). 
+I have 2 years of experience as a Mobile Developer in an IT company (Nep Tech Pvt. Ltd).
+Currently, I am pursuing my Master's degree in IT.
+I am passionate about mobile and web development and love learning new technologies.
+</p>
+</div>
+</section>
+
+<!-- EDUCATION TABLE -->
+<section>
+<h2>Education</h2>
+
+<table>
+<tr>
+<th>Level</th>
+<th>Institute</th>
+<th>Location</th>
+</tr>
+
+<tr>
+<td>School Level</td>
+<td>Pokhara Secondary School</td>
+<td>Pokhara, Nepal</td>
+</tr>
+
+<tr>
+<td>Bachelor (B.Sc CSIT)</td>
+<td>Soch College of IT</td>
+<td>Nepal</td>
+</tr>
+
+<tr>
+<td>Master's Degree</td>
+<td>KCGI (Current)</td>
+<td>Japan</td>
+</tr>
+</table>
+</section>
+
+<!-- SKILLS -->
+<section>
+<h2>Skills</h2>
+
+<ul class="skills-list">
+    <li>HTML</li>
+    <li>CSS</li>
+    <li>Java</li>
+    <li>Python</li>
+    <li>Flutter</li>
+    <li>Node.js</li>
+</ul>
+</section>
+
+<!-- WORK EXPERIENCE -->
+<section>
+<h2>Work Experience</h2>
+
+<div class="card">
+<p>
+<b>Mobile Developer</b> – Nep Tech Pvt. Ltd<br><br>
+• Developed mobile applications using Flutter<br>
+• Worked on UI/UX improvements<br>
+• Integrated APIs and backend services<br>
+• 2 Years Professional Experience
+</p>
+</div>
+</section>
+
+<!-- HOBBIES -->
+<section>
+<h2>Hobbies</h2>
+
+<div class="skills-list">
+    <li>Hiking</li>
+    <li>Watching Films</li>
+    <li>Reading Books</li>
+    <li>Traveling</li>
+    <li>Coding</li>
+</div>
+</section>
+
+<!-- PROJECTS -->
+<section>
+<h2>Projects</h2>
+<div class="project">
+<p>Hamro Palika App, Math Game Application</p>
+</div>
+</section>
+
+<!-- CONTACT -->
+<section>
+<h2>Contact</h2>
+
+<p>Email: <a href="mailto:bishalregmi13@gmail.com">bishalregmi13@gmail.com</a></p>
+<p>Phone: <a href="tel:07047455928">07047455928</a></p>
+
+<br>
+
+<p><b>Location:</b></p>
+<iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d224976.3469533208!2d83.79180342522014!3d28.229926133174235!2m3!1f0!2f0!3d0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3995937bbf0376ff%3A0xf6cf823b25802164!2sPokhara%2C%20Nepal!5e0!3m2!1sen!2sjp!4v1782471311447!5m2!1sen!2sjp"
+width="200" height="200" style="border:0;" allowfullscreen="" loading="lazy"></iframe>
+
+</section>
+
+<footer>
+<p>© 2026 Bishal Regmi. All Rights Reserved.</p>
+</footer>
+
+</div>
+
+</body>
 </html>
